@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Clases particulares presenciales de matemática con Martina Gutiérrez, estudiante de Pedagogía en Matemática en la USACH. De 5° básico a 4° medio.">
+  <meta name="theme-color" content="#fcf8f6">
+  <title>Martina Gutiérrez · Matemática con calma</title>
+  <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <!-- Iconos locales: no se necesita una biblioteca ni conexión para mostrarlos. -->
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.3-4.8a8.5 8.5 0 1 1 16.2-4Z"/><path d="M8.1 7.4c.6-.4 1.2 1.3 1.4 1.7.2.5-.6 1-.6 1.3.5 1.4 1.6 2.5 3 3 .4.2.8-.8 1.3-.8.4 0 2.1.9 2.1 1.4 0 1.1-1.1 1.8-2 1.7-2.9-.3-6.1-3.4-6.6-6.2-.1-.7.7-1.9 1.4-2.1Z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="m12 20-8-7.7C-.7 7.6 6.5.4 12 6c5.5-5.6 12.7 1.6 8 6.3Z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5v15M3 4c4-.7 6.5-.3 9 1 2.5-1.3 5-1.7 9-1v14c-4-.7-6.5-.3-9 1-2.5-1.3-5-1.7-9-1Z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5ZM20 2v4M18 4h4"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-graduate" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5ZM6 11v6c4 3 8 3 12 0v-6M22 9v7"/></symbol>
+  </defs></svg>
+
+  <div class="topline"><div class="container"><span>Un poquito de práctica. Mucha más confianza.</span><span><svg class="icon"><use href="#i-pin"/></svg> Clases 100% presenciales</span></div></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Martina, volver al inicio">martina<span class="brand-dot">.</span><small>MATEMÁTICA CON CALMA</small></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav"><svg class="icon"><use href="#i-menu"/></svg></button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a><a href="#niveles">Mis clases</a><a href="#horarios">Horarios</a><a href="#precios">Valores</a>
+        <a class="button button-small button-outline" href="#contacto" data-whatsapp>Conversemos <svg class="icon"><use href="#i-whatsapp"/></svg></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero container" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="tiny-flower" aria-hidden="true">✳</span> HOLA, SOY <span class="profile-name">MARTINA GUTIÉRREZ</span></p>
+        <h1 id="hero-title">La matemática <br>se aprende <br><em>paso a paso.</em></h1>
+        <p class="hero-subtitle" id="hero-subtitle">Clases particulares de matemática</p>
+        <p class="hero-description">Te acompaño a entender, resolver tus dudas y descubrir que tú también puedes. Sin apuros y a tu ritmo.</p>
+        <div class="hero-actions"><a class="button" href="#contacto" data-whatsapp><svg class="icon"><use href="#i-whatsapp"/></svg> Escríbeme por WhatsApp</a><a class="text-link" href="#niveles">Conoce mis clases <svg class="icon"><use href="#i-arrow"/></svg></a></div>
+        <div class="hero-note"><span class="note-icon"><svg class="icon"><use href="#i-book"/></svg></span><span>De <strong>5° básico a 4° medio</strong> <br>Un espacio para aprender con confianza.</span></div>
+      </div>
+      <div class="hero-visual">
+        <span class="math-doodle doodle-one" aria-hidden="true">x² + y²</span><span class="math-doodle doodle-two" aria-hidden="true">÷</span>
+        <svg class="hero-spark" viewBox="0 0 62 62" fill="none" aria-hidden="true"><path d="M31 3c0 21-7 28-28 28 21 0 28 7 28 28 0-21 7-28 28-28C38 31 31 24 31 3Z" stroke="currentColor" stroke-width="2"/></svg>
+        <div class="portrait-frame"><img id="martina-photo" src="./img/martina.jpg" width="900" height="1080" alt="Retrato ilustrado de ejemplo para la foto de Martina" fetchpriority="high"><div class="portrait-caption" id="portrait-caption">Retrato ilustrado de ejemplo</div></div>
+        <div class="floating-note welcome-note"><span class="note-heart"><svg class="icon"><use href="#i-heart"/></svg></span><span>Aquí, todas las preguntas<br><strong>son bienvenidas.</strong></span></div>
+        <div class="floating-note pace-note"><svg class="icon"><use href="#i-spark"/></svg><span>A tu ritmo,<br><strong>con confianza.</strong></span></div>
+        <p class="visual-caption"><span class="status-dot"></span> Estudiante de Pedagogía en Matemática · USACH</p>
+      </div>
+    </section>
+
+    <div class="container"><p class="demo-notice" id="data-notice" role="status" hidden></p></div>
+
+    <div class="benefits-wrap"><div class="container benefits">
+      <div class="benefit"><span class="benefit-icon"><svg class="icon"><use href="#i-heart"/></svg></span><div><strong>Paciencia para aprender</strong><p>Tus dudas tienen su espacio.</p></div></div>
+      <div class="benefit"><span class="benefit-icon"><svg class="icon"><use href="#i-book"/></svg></span><div><strong>Clases pensadas para ti</strong><p>Según tu nivel y tus objetivos.</p></div></div>
+      <div class="benefit"><span class="benefit-icon"><svg class="icon"><use href="#i-spark"/></svg></span><div><strong>Pequeños pasos, grandes logros</strong><p>Más herramientas y confianza.</p></div></div>
+    </div></div>
+
+    <section class="section container about-section" id="sobre-mi" aria-labelledby="about-title">
+      <div><p class="eyebrow">UN POQUITO SOBRE MÍ</p><h2 id="about-title">Entender <br><em>cambia todo.</em></h2><div class="university-tag"><svg class="icon"><use href="#i-graduate"/></svg><span>Pedagogía en Matemática<br><strong>Universidad de Santiago de Chile</strong></span></div></div>
+      <div class="about-copy"><p class="about-intro">¡Hola! Soy <span class="profile-name">Martina Gutiérrez</span> <span aria-hidden="true">✿</span></p><div id="about-text" class="prose"></div><p class="signature" aria-hidden="true">Con cariño, Martina</p></div>
+    </section>
+
+    <section class="section container levels-section" id="niveles" aria-labelledby="levels-title">
+      <div class="section-heading"><div><p class="eyebrow">APRENDAMOS EN EQUIPO</p><h2 id="levels-title">Una clase para <em>tu etapa.</em></h2></div><p>Reforzamos las bases, preparamos tus pruebas<br class="desktop-break"> y avanzamos con ejercicios que hacen sentido.</p></div>
+      <div id="levels-grid" class="levels-grid"></div>
+      <p class="gentle-note"><svg class="icon"><use href="#i-heart"/></svg> No necesitas saberlo todo para empezar. Para eso estamos aquí.</p>
+    </section>
+
+    <section class="schedule-section" id="horarios" aria-labelledby="schedule-title"><div class="container section">
+      <div class="section-heading"><div><p class="eyebrow">HAGAMOS UN ESPACIO PARA APRENDER</p><h2 id="schedule-title">Mis horarios <em>disponibles.</em></h2></div></div>
+      <div class="schedule-toolbar"><p><svg class="icon"><use href="#i-clock"/></svg> Horarios de Chile continental</p><div class="schedule-filters" role="group" aria-label="Filtrar días de la semana"><button type="button" class="active" data-filter="all" aria-pressed="true">Toda la semana</button><button type="button" data-filter="weekdays" aria-pressed="false">Lun – Vie</button><button type="button" data-filter="weekend" aria-pressed="false">Fin de semana</button></div></div>
+      <div id="schedule-grid" class="schedule-grid" aria-live="polite"></div>
+      <div class="schedule-bottom"><p><svg class="icon"><use href="#i-plus"/></svg><span id="availability-note">Los horarios se coordinan directamente por WhatsApp.</span></p><a class="text-link" href="#contacto" data-whatsapp>Consultar un horario <svg class="icon"><use href="#i-arrow"/></svg></a></div>
+      <p class="schedule-disclaimer">Los bloques se muestran como referencia. Escríbeme para confirmar disponibilidad; esta página no realiza reservas.</p>
+    </div></section>
+
+    <section class="section container" id="precios" aria-labelledby="prices-title">
+      <div class="section-heading"><div><p class="eyebrow">INVERTIR EN TU APRENDIZAJE</p><h2 id="prices-title">Clases claras.<br><em>Valores también.</em></h2></div><p>Tiempo para preguntar, practicar<br class="desktop-break"> y entender de verdad. Valores en pesos chilenos.</p></div>
+      <div class="prices-layout"><div class="prices-grid" id="prices-grid"></div><aside class="location-card"><span class="location-icon"><svg class="icon"><use href="#i-pin"/></svg></span><p class="eyebrow">APRENDEMOS EN PERSONA</p><h3>Cerca de ti, <br>paso a paso.</h3><p>Las clases son <strong>solo presenciales.</strong> Coordinamos el lugar por WhatsApp.</p><div class="location-area"><span>Zona de clases</span><strong id="class-area"></strong></div><p class="location-small">Consulta la cobertura antes de coordinar tu clase.</p></aside></div>
+    </section>
+
+    <section class="testimonials-section"><div class="section container" id="testimonios" aria-labelledby="testimonials-title"><div class="center-heading"><p class="eyebrow">CADA AVANCE TIENE UNA HISTORIA</p><h2 id="testimonials-title">Aprender se siente <em>así.</em></h2><p>Palabras de quienes comparten este camino.</p></div><p class="sample-label" id="sample-testimonials" hidden>Testimonios de ejemplo: se reemplazarán por experiencias reales con autorización.</p><div class="testimonials-grid" id="testimonials-grid"></div></div></section>
+
+    <section class="section container faq-section" id="preguntas" aria-labelledby="faq-title"><div class="faq-intro"><p class="eyebrow">RESOLVAMOS TUS DUDAS</p><h2 id="faq-title">Antes de <br><em>empezar.</em></h2><p>Preguntar siempre es un buen primer paso.</p><a class="text-link" href="#contacto" data-whatsapp>¿Conversamos? <svg class="icon"><use href="#i-arrow"/></svg></a></div><div class="faq-list" id="faq-list"></div></section>
+
+    <section class="container contact-section" id="contacto" aria-labelledby="contact-title"><div class="contact-card"><div class="contact-doodle" aria-hidden="true">✳</div><div><p class="eyebrow">EL PRIMER PASO ES CONVERSAR</p><h2 id="contact-title">Vamos a hacer las mates<br><em>un poquito más fáciles.</em></h2><p>Cuéntame en qué curso estás y qué te gustaría reforzar.<br class="desktop-break"> Busquemos juntos la mejor forma de aprender.</p></div><div class="contact-actions"><a class="button" href="#contacto" data-whatsapp><svg class="icon"><use href="#i-whatsapp"/></svg> Escríbeme por WhatsApp</a><div id="social-links" class="social-links"></div><p class="contact-status" id="contact-status" hidden>El contacto estará disponible cuando Martina publique sus datos.</p><span class="contact-caption">Para alumnos y apoderados <svg class="icon"><use href="#i-heart"/></svg></span></div></div></section>
+  </main>
+
+  <footer class="site-footer container"><a class="brand footer-brand" href="#inicio">martina<span class="brand-dot">.</span><small>MATEMÁTICA CON CALMA</small></a><p>Hecho con cariño y un poquito de matemática.<br><span>© <span id="year"></span> <span class="profile-name">Martina Gutiérrez</span> · Chile</span></p><a class="admin-link" href="./admin.html">Acceso Martina <svg class="icon"><use href="#i-arrow"/></svg></a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><div class="noscript-message">Activa JavaScript para ver los horarios, valores y datos de contacto de Martina.</div></noscript>
+</body>
+</html>

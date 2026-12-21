@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es-CL">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#fcf8f6">
+    <title>Mi espacio · Martina Gutiérrez</title>
+    <link rel="icon" type="image/svg+xml" href="./img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/admin.css">
+    <script type="module" src="./js/admin.js"></script>
+  </head>
+  <body>
+    <a class="admin-skip" href="#main-content">Ir al contenido</a>
+
+    <section id="login-view" class="login-view" aria-labelledby="login-title">
+      <div class="login-brand">
+        <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">m.</span><span>Martina Gutiérrez<small>MATEMÁTICA CON CONFIANZA</small></span></a>
+        <div class="login-intro">
+          <span class="eyebrow">TU PEQUEÑO ESPACIO</span>
+          <h1>Todo listo para <br>seguir enseñando.</h1>
+          <p>Actualiza tus horarios, comparte lo que haces y mantén tu página tan al día como tú.</p>
+          <div class="login-illustration" aria-hidden="true"><span>√</span><span>∞</span><span>+ <br> −</span><span>x²</span></div>
+        </div>
+        <a class="back-link" href="./index.html">← Volver a mi página</a>
+      </div>
+      <div class="login-card-wrap">
+        <div class="login-card">
+          <span class="tiny-label">TU ESPACIO DE EDICIÓN</span>
+          <h2 id="login-title">Crea tu acceso</h2>
+          <p id="login-description">Elige un correo como nombre de usuario y una contraseña para este navegador.</p>
+          <div class="notice local-access-notice">
+            <strong>Acceso de este navegador</strong>
+            <p>El correo se usa como nombre de usuario; no enviamos ni verificamos correos. Este acceso se puede omitir desde el navegador: no es una cuenta segura en la nube.</p>
+            <p>Guardar aquí solo cambia tu borrador local. Para compartir cambios con tus alumnos, descarga el contenido y súbelo a GitHub.</p>
+          </div>
+          <form id="login-form">
+            <div class="form-field"><label for="email">Correo electrónico</label><input id="email" type="email" autocomplete="username" placeholder="tu.correo@ejemplo.cl" required maxlength="254"></div>
+            <div class="form-field"><label for="password">Contraseña</label><div class="password-field"><input id="password" type="password" autocomplete="new-password" required minlength="8" maxlength="200" aria-describedby="password-hint"><button id="toggle-password" class="password-toggle" type="button" aria-label="Mostrar contraseñas" aria-pressed="false">Ver</button></div><small id="password-hint" class="field-hint">Usa al menos 8 caracteres. Guárdala en tu gestor de contraseñas.</small></div>
+            <div id="confirm-password-field" class="form-field"><label for="confirm-password">Repite la contraseña</label><input id="confirm-password" type="password" autocomplete="new-password" minlength="8" maxlength="200" required></div>
+            <p id="login-message" class="login-message" role="status" aria-live="polite">Comprobando el acceso de este navegador…</p>
+            <button id="login-button" class="button button-primary button-full" type="submit" disabled>Crear mi acceso <span aria-hidden="true">→</span></button>
+          </form>
+          <p class="login-footnote">Tu acceso y tus borradores se guardan en este navegador. <br>Conserva una copia descargada de tu contenido.</p>
+        </div>
+      </div>
+    </section>
+
+    <div id="editor-view" class="editor-view" hidden>
+      <aside class="sidebar" aria-label="Navegación del panel">
+        <a class="brand" href="./index.html" target="_blank" rel="noopener"><span class="brand-mark" aria-hidden="true">m.</span><span>Martina<small>MI ESPACIO</small></span></a>
+        <div class="sidebar-label">MI PÁGINA</div>
+        <nav id="editor-nav" class="editor-nav" aria-label="Secciones para editar"></nav>
+        <div class="sidebar-bottom"><div class="sidebar-tip"><span aria-hidden="true">✦</span><p>Un cambio pequeño. <br>Una página más tuya.</p></div><button id="logout-button" class="logout-button" type="button">Cerrar sesión <span aria-hidden="true">↗</span></button></div>
+      </aside>
+      <main id="main-content" class="editor-main" tabindex="-1">
+        <header class="editor-topbar"><span class="breadcrumb">Mi espacio <span aria-hidden="true">/</span> <span id="breadcrumb-current">Sobre mí</span></span><a class="button button-outline button-small" href="./index.html" target="_blank" rel="noopener">Ver mi página <span aria-hidden="true">↗</span></a></header>
+        <div class="editor-content">
+          <div class="welcome-line"><span class="eyebrow">HECHO CON CARIÑO, POR TI</span><span id="connection-badge" class="connection-badge">Acceso de este navegador</span></div>
+          <div class="editor-heading"><div><h1 id="section-title">Un poquito sobre ti</h1><p id="section-description">Cuéntales a tus futuros alumnos quién está detrás de las clases.</p></div><span class="heading-flower" aria-hidden="true">✳</span></div>
+          <section class="publish-card" aria-labelledby="publish-title">
+            <div class="publish-intro"><span class="publish-mark" aria-hidden="true">↗</span><div><h2 id="publish-title">De tu borrador a tu página</h2><p>Guardar aquí solo actualiza este navegador. Tus alumnos ven el archivo que publiques en GitHub.</p></div></div>
+            <ol class="publish-steps"><li>Guarda tus cambios.</li><li>Descarga <code>content.json</code>.</li><li>Reemplaza <code>data/content.json</code> en GitHub para publicar.</li></ol>
+            <div class="publish-actions"><button id="export-button" class="button button-outline" type="button">Descargar para publicar <span aria-hidden="true">↓</span></button><button id="import-button" class="button button-text" type="button">Importar contenido</button><input id="import-file" type="file" accept="application/json,.json" hidden><a href="./README.md" target="_blank" rel="noopener">Ver los pasos ↗</a></div>
+            <p class="publish-hint">Puedes importar un archivo descargado para continuar en otro navegador. El archivo contiene tu página, sin correo de acceso ni contraseña.</p>
+          </section>
+          <div id="editor-notice" class="notice" role="status" hidden></div>
+          <form id="editor-form" novalidate>
+            <div id="section-content"></div>
+            <footer class="save-bar"><div class="save-description"><span id="dirty-dot" class="dirty-dot" aria-hidden="true"></span><div><strong id="save-state">Borrador al día</strong><span id="save-help">Para publicar, descarga y sube el archivo a GitHub.</span></div></div><div class="save-actions"><button id="reset-button" class="button button-text" type="button" disabled>Descartar</button><button id="save-button" class="button button-primary" type="submit">Guardar en este navegador <span aria-hidden="true">✓</span></button></div></footer>
+          </form>
+          <p class="editor-footer">Matemática con paciencia. Una página con cariño.</p>
+        </div>
+      </main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <noscript><p class="noscript">Este panel necesita JavaScript. Actívalo en tu navegador para continuar.</p></noscript>
+  </body>
+</html>

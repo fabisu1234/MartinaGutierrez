@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "name": "Martina Gutiérrez",
+    "subtitle": "Clases particulares de matemática",
+    "about": "¡Hola! Soy Martina, estudiante de Pedagogía en Matemática en la Universidad de Santiago de Chile (USACH). Me encanta acompañar a cada estudiante a descubrir que sí puede con la matemática.\n\nEn mis clases avanzamos a tu ritmo, resolvemos dudas sin miedo y conectamos lo que aprendes con ejemplos cercanos. Mi idea es que entiendas el porqué, ganes confianza y te sientas preparado para tus próximos desafíos.",
+    "photoUrl": "./img/martina.jpg",
+    "area": "Ñuñoa y Providencia, Santiago",
+    "availabilityNote": "Horarios de referencia en hora de Chile. Escríbeme para confirmar disponibilidad y coordinar tu clase.",
+    "whatsapp": "",
+    "whatsappMessage": "¡Hola, Martina! Vi tu página y me gustaría consultar por clases particulares de matemática. El curso es: ",
+    "instagram": "",
+    "email": "",
+    "otherSocialLabel": "",
+    "otherSocialUrl": ""
+  },
+  "levels": [
+    {
+      "id": "basica",
+      "title": "Enseñanza básica",
+      "range": "5° a 8° básico",
+      "description": "Una buena base para aprender con confianza, paso a paso.",
+      "topics": [
+        "Números y operaciones",
+        "Fracciones y porcentajes",
+        "Álgebra inicial",
+        "Geometría y medición",
+        "Resolución de problemas"
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Enseñanza media",
+      "range": "1° a 4° medio",
+      "description": "Entender la materia, conectar ideas y preparar tus evaluaciones.",
+      "topics": [
+        "Álgebra y ecuaciones",
+        "Funciones y gráficos",
+        "Geometría y trigonometría",
+        "Probabilidad y estadística",
+        "Preparación de pruebas"
+      ]
+    }
+  ],
+  "schedule": [
+    {
+      "id": "lun-1",
+      "day": "lunes",
+      "start": "16:00",
+      "end": "17:00"
+    },
+    {
+      "id": "lun-2",
+      "day": "lunes",
+      "start": "17:30",
+      "end": "18:30"
+    },
+    {
+      "id": "mar-1",
+      "day": "martes",
+      "start": "16:00",
+      "end": "17:00"
+    },
+    {
+      "id": "mie-1",
+      "day": "miercoles",
+      "start": "17:00",
+      "end": "18:00"
+    },
+    {
+      "id": "jue-1",
+      "day": "jueves",
+      "start": "16:00",
+      "end": "17:00"
+    },
+    {
+      "id": "jue-2",
+      "day": "jueves",
+      "start": "17:30",
+      "end": "18:30"
+    },
+    {
+      "id": "sab-1",
+      "day": "sabado",
+      "start": "10:00",
+      "end": "11:00"
+    },
+    {
+      "id": "sab-2",
+      "day": "sabado",
+      "start": "11:30",
+      "end": "12:30"
+    }
+  ],
+  "prices": [
+    {
+      "id": "clase",
+      "title": "Una clase, un avance",
+      "amount": 15000,
+      "detail": "por clase de 60 minutos",
+      "featured": false,
+      "features": [
+        "Clase individual y presencial",
+        "Contenido a tu ritmo",
+        "Ejercicios y material de apoyo"
+      ]
+    },
+    {
+      "id": "pack",
+      "title": "Aprendamos con constancia",
+      "amount": 54000,
+      "detail": "pack de 4 clases de 60 minutos",
+      "featured": true,
+      "features": [
+        "Todo lo de la clase individual",
+        "Seguimiento de tus avances",
+        "Coordinamos los horarios por WhatsApp"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "name": "Ejemplo: Sofía M.",
+      "course": "8° básico",
+      "comment": "Me daba vergüenza preguntar, pero con Martina puedo resolver todas mis dudas. Ahora entiendo mucho mejor las fracciones."
+    },
+    {
+      "id": "test-2",
+      "name": "Ejemplo: Camila R.",
+      "course": "Apoderada de 1° medio",
+      "comment": "Mi hijo está mucho más seguro con la matemática. Me encanta la paciencia y la forma cercana en que explica."
+    },
+    {
+      "id": "test-3",
+      "name": "Ejemplo: Tomás A.",
+      "course": "3° medio",
+      "comment": "Las clases me ayudaron a ordenar las ideas y a preparar las pruebas con más tranquilidad. ¡Los ejercicios por fin tienen sentido!"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "¿Cómo coordino una clase?",
+      "answer": "Revisa los horarios y escríbeme por WhatsApp con el curso del estudiante, los temas que necesita reforzar y el horario que le acomoda. Confirmamos todos los detalles por ese medio."
+    },
+    {
+      "id": "faq-2",
+      "question": "¿Las clases son presenciales u online?",
+      "answer": "Todas las clases son presenciales. Coordinamos por WhatsApp el lugar dentro de mi zona de clases y los detalles del encuentro."
+    },
+    {
+      "id": "faq-3",
+      "question": "¿Qué necesito llevar a la clase?",
+      "answer": "Tu cuaderno, lápices y, si tienes, las guías o pruebas de tu colegio. Puedes enviarme antes una foto de la materia para preparar mejor la clase."
+    },
+    {
+      "id": "faq-4",
+      "question": "¿Puedo tomar una clase para preparar una prueba?",
+      "answer": "¡Sí! Podemos trabajar dudas específicas o preparar una evaluación. Avísame qué temas entran y cuándo es tu prueba para organizar la sesión."
+    },
+    {
+      "id": "faq-5",
+      "question": "¿Qué pasa si necesito cambiar el horario?",
+      "answer": "Escríbeme con la mayor anticipación posible para revisar otro horario disponible. Acordamos directamente las condiciones y la nueva fecha."
+    }
+  ]
+}
